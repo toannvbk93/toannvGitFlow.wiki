@@ -54,3 +54,15 @@
 `$ git submodule update`<br />
 ### - If can not clone submodule
 #### + Check sshkey
+### If sshkey not found
+#### On windows
+1. Open Git Bash that you just installed (Start->All Programs->Git->Git Bash)<br />
+2. Type in the following: ssh-keygen -t rsa (when prompted, enter password, key name can stay the same)<br />
+3. Open file your_home_directory/.ssh/id_rsa.pub with your favorite text editor, and copy contents to your Git 4. repository’s keys field (GitHub, beanstalk, or any other repository provider), under your account.<br />
+4. Be sure that you don’t copy any whitespace while copying public key’s content (id_rsa.pub)<br />
+#### On mac
+1. Start the terminal
+2. Navigate to your home directory by typing: cd ~/
+3. Execute the following command: ssh-keygen -t rsa (when prompted, enter password, key name can stay the same)
+4. open file you’ve just created ~/.ssh/id_rsa.pub with your favorite text editor, and copy contents to your Git repository’s keys field (GitHub, beanstalk, or any other repository provider), under your account.
+5. Be sure that you don’t copy any whitespace while copying public key’s content (id_rsa.pub)
