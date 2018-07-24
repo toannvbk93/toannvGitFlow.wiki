@@ -41,3 +41,10 @@
 `$ git fetch`<br/>
 ### Or
 `$ git pull`<br/>
+
+### - If want reset commit
+#### + Check commit log:
+`$ git log --oneline`
+#### + Copy name commit
+#### + Reset commit:
+`$ git reset --hard HEAD `
