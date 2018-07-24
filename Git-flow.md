@@ -48,3 +48,9 @@
 #### + Copy name commit
 #### + Reset commit:
 `$ git reset --hard name_commit `
+
+*Do with submodule*
+$ git submodule init
+$ git submodule update
+### - If can not clone submodule
+#### + Check sshkey
