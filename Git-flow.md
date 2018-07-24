@@ -47,4 +47,4 @@
 `$ git log --oneline`
 #### + Copy name commit
 #### + Reset commit:
-`$ git reset --hard nam_commit `
+`$ git reset --hard name_commit `
