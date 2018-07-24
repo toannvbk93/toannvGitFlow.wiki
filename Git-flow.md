@@ -67,6 +67,6 @@
 4. open file you’ve just created ~/.ssh/id_rsa.pub with your favorite text editor, and copy contents to your Git repository’s keys field (GitHub, beanstalk, or any other repository provider), under your account.
 5. Be sure that you don’t copy any whitespace while copying public key’s content (id_rsa.pub)
 
-####After all step:
+#### After all step:
 1. Coppy content of file id_rsa.pub<br />
 2. Paste to github setting sshkey<br />
