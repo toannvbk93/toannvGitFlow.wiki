@@ -49,7 +49,7 @@
 #### + Reset commit:
 `$ git reset --hard name_commit `
 
-**Do with submodule**<br />
+**Work with submodule**<br />
 `$ git submodule init`<br />
 `$ git submodule update`<br />
 ### - If can not clone submodule
