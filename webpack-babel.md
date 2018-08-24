@@ -1,4 +1,5 @@
 4.npm i babel-loader babel-core babel-preset-env babel-preset-react --save-dev
+
 5.create webpack.config.js file
                 const path = require('path');
 
