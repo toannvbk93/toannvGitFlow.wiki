@@ -70,3 +70,8 @@
 #### After all step:
 1. Coppy content of file id_rsa.pub<br />
 2. Paste to github setting sshkey<br />
+
+# Edit message commit
+**Commit has not been pushed online**
+1. On the command line, navigate to the repository that contains the commit you want to amend.
+2. Type `git commit --amend` and press Enter.
